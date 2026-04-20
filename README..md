@@ -29,3 +29,41 @@ Primary resources for the Online Store API:
 ## 🌐 Subtask 1.2: Base URI & Versioning
 
 ### Base URL Structure:
+
+
+### Explanation:
+- `api.onlinestore.com` → domain
+- `/v1/` → versioning for backward compatibility
+- Future updates can become `/v2/` without breaking existing clients
+
+---
+
+# 📖 Step 2: Read Operations (GET)
+
+## 📦 Subtask 2.1: Get All Products
+
+
+Returns a list of all available products.
+
+---
+
+## 🔍 Subtask 2.2: Get Single Product
+
+
+Returns details of product with ID 101.
+
+---
+
+## 🎯 Subtask 2.3: Filtering, Sorting & Pagination
+
+
+### Query Parameters:
+- `category` → filter products by category
+- `sort` → sort results (price_asc, price_desc)
+- `limit` → number of results per page
+
+---
+
+# ✍️ Step 3: Write Operations
+
+## 🧾 Subtask 3.1: Create Order (POST)
